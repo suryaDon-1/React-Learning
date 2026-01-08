@@ -5,11 +5,14 @@ function Number() {
     function Increment(){
     setNum(Num + 1);
 };
+    function Decrement(){
+    setNum(Num - 1);
+};
   return (
     <div>
       <h1>the Number is {Num}</h1>
       <button onClick={Increment}>Increment</button>
-      <button onClick={()=> setNum(Num - 1)}>Decrement</button>
+      <button onClick={Decrement}>Decrement</button>
     </div>
   )
 }
